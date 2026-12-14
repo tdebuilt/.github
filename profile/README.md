@@ -21,8 +21,3 @@ Open-source apps and devices for a self-hosted home: no ads, no tracking, your d
 - **[Aubade](https://github.com/tdebuilt/aubade)**: gentle alarm clock, easy to stop half asleep. Fork of
   [Fossify Clock](https://github.com/FossifyOrg/Clock).
 - **[Hemi](https://github.com/tdebuilt/hemi)**: migraine diary, offline and private.
-
-## In development
-
-- **[VaulTV](https://github.com/tdebuilt/vaultv)**: IPTV player for TV boxes, designed around end-to-end
-  encrypted sync. Not ready for daily use yet.
